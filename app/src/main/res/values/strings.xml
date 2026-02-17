@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Animation</string>
+    <string name="rocket_desc">Rocket</string>
+    <string name="launch_text">¡Hacia el infinito y más allá!</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:oneshot="false">
+
+    <!-- Replace these drawable names with your actual PNG resource names (put them in res/drawable/) -->
+    <item android:drawable="@drawable/flame_frame1" android:duration="80" />
+    <item android:drawable="@drawable/flame_frame2" android:duration="80" />
+    <item android:drawable="@drawable/flame_frame3" android:duration="80" />
+    <item android:drawable="@drawable/flame_frame4" android:duration="80" />
+    <item android:drawable="@drawable/flame_frame5" android:duration="80" />
+    <item android:drawable="@drawable/flame_frame6" android:duration="80" />
+    <item android:drawable="@drawable/flame_frame7" android:duration="80" />
+    <item android:drawable="@drawable/flame_frame8" android:duration="80" />
+
+</animation-list>

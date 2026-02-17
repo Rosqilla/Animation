@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- Texto arriba -->
+    <TextView
+        android:id="@+id/title_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/launch_text"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Contenedor vertical centrado que muestra el cohete y el fuego debajo -->
+    <LinearLayout
+        android:id="@+id/rocket_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.5">
+
+        <!-- Rocket (tamaño desde dimens) -->
+        <ImageView
+            android:id="@+id/rocket"
+            android:layout_width="@dimen/rocket_size"
+            android:layout_height="@dimen/rocket_size"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/rocket_desc"
+            android:src="@drawable/rocket" />
+
+        <!-- Flame debajo del cohete (tamaño desde dimens) y solapada al borde inferior del cohete -->
+        <ImageView
+            android:id="@+id/flame_bg"
+            android:layout_width="@dimen/flame_size"
+            android:layout_height="@dimen/flame_size"
+            android:layout_marginTop="0dp"
+            android:contentDescription="@null"
+            android:scaleType="centerCrop"
+            android:src="@drawable/flame_anim" />
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

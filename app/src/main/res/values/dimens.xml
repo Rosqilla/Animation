@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tamaños centralizados para cohete y fuego -->
+    <dimen name="rocket_size">180dp</dimen>
+    <dimen name="flame_size">100dp</dimen>
+    <!-- overlap en dp negativo para solapar el fuego con el cohete -->
+    <dimen name="flame_overlap">-1dp</dimen>
+</resources>
+
